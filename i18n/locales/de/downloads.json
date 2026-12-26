@@ -1,0 +1,12 @@
+{
+    "downloads.fits": "Voraussichtlich passend für Ihr Gerät",
+    "downloads.large": "Könnte zuviel Speicher benötigen",
+    "downloads.failed": "Download fehlgeschlagen",
+    "downloads.restartHint": "Dieser Download konnte nicht fortgesetzt werden. Starten Sie den Vorgang erneut, um ihn herunterzuladen.",
+    "downloads.badge": "Downloads ({{count}})",
+    "downloads.status.paused": "Angehalten",
+    "downloads.status.downloading": "Downloading",
+    "downloads.status.pausing": "angehalten…",
+    "downloads.status.completed": "Fertig",
+    "downloads.status.failed": "Fehlgeschlagen"
+}

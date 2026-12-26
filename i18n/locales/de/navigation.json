@@ -1,0 +1,12 @@
+{
+    "navigation.about": "Über",
+    "navigation.api": "API",
+    "navigation.dataSources": "Datenquellen",
+    "navigation.formatting": "Formatierung",
+    "navigation.logs": "Logs",
+    "navigation.lorebooks": "Lorebooks",
+    "navigation.models": "Modelle",
+    "navigation.sampler": "Sampler",
+    "navigation.settings": "Einstellungen",
+    "navigation.tts": "TTS"
+}

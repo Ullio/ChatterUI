@@ -1,0 +1,5 @@
+{
+    "multiDropdown.counter_one": "Ausgewählte {{count}} Elemente",
+    "multiDropdown.counter_other": "Ausgewählte {{count}} Elemente",
+    "multiDropdown.noItemsSelected": "Keine Elemente ausgewählt"
+}

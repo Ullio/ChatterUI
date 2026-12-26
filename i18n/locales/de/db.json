@@ -1,0 +1,4 @@
+{
+    "db.migrationerror.description": "Hier ist etwas gründlich schiefgelaufen! Melden Sie diesen Fehler bitte weiter unten und fügen Sie einen Screenshot des oben stehenden Protokolls bei.",
+    "db.migrationerror.title": "Datenbankmigration fehlgeschlagen!"
+}

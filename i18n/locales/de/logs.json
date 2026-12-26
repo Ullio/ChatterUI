@@ -1,0 +1,9 @@
+{
+    "logs.alert.delete.description": "Sicher, daß alle Logs gelöscht werden sollen? Das kann nicht rückgängig gemacht werden!",
+    "logs.alert.delete.title": "Logs löschen",
+    "logs.export": "Exportiere Logs",
+    "logs.flush": "Flush Logs",
+    "logs.title": "Logs",
+    "logs.toast.downloaderror": "Logs konnten nich expertiert werden",
+    "logs.toast.downloadok": "Logs Downloaded!"
+}

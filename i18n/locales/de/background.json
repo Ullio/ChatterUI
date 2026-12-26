@@ -1,0 +1,6 @@
+{
+    "background.title": "ChatterUI funktioniert",
+    "background.description": "Generierungen und Downloads laufen im Hintergrund weiter",
+    "background.downloading": "Downloading ({{count}})",
+    "background.downloadHint": "Tippen, um Downloads anzuzeigen. Andere aktive Aufgaben laufen weiter."
+}

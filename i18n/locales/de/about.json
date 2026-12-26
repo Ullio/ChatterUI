@@ -1,0 +1,12 @@
+{
+    "about.description.primary": "ChatterUI ist eine kostenlose, von Vali-98 entwickelte Open-Source-Anwendung.",
+    "about.description.support": "Diese App ist ein Herzensprojekt, an dem ich in meiner Freizeit arbeite. Wenn Ihnen die App gefällt, könnten Sie ihre Entwicklung unterstützen!",
+    "about.devMode.disableAction": "Deaktiviere Entwickler-Modus",
+    "about.devMode.disabledMessage": "Entwickler-Modus deaktiviert.",
+    "about.devMode.enabledMessage": "Entwickler-Modus ist nun aktiviert.",
+    "about.logsReminder": "Nicht vergessen, die Logs beizulegen",
+    "about.reportIssue": "Gibt es ein Problem? Melden Sie es hier:",
+    "about.support.button": "Unterstütze ChatterUI",
+    "about.support.label": "Spende hier für ChatterUI:",
+    "about.versionPrefix": "v"
+}

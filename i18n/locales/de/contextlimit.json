@@ -1,0 +1,6 @@
+{
+    "contextlimit.allocation": "Kontextzuweisung Context Allocation",
+    "contextlimit.chat": "Chat-Kontext",
+    "contextlimit.generated": "erstellt",
+    "contextlimit.warning": "Zu kleiner Chat-Kontext läßt Text schneller vergessen"
+}

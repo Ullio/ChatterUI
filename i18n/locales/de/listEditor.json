@@ -1,0 +1,4 @@
+{
+    "listEditor.duplicateValueError": "Wert existiert bereits",
+    "listEditor.emptyValueError": "Wert darf nicht leer sein"
+}
